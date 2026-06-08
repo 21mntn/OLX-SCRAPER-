@@ -1,4 +1,5 @@
-# http://83.168.107.97:5000/login
+# http://83.168.107.97:5001/login
+# hasło TAJNE więc damy na karteczce po kryjomu
 
 # OLX-SCRAPER-
 # OLX Scraper — pobieranie, selekcja i składowanie danych ofertowych z OLX.pl
